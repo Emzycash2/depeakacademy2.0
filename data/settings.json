@@ -1,0 +1,19 @@
+{
+  "schoolName": "Depeak Academy",
+  "shortName": "Depeak",
+  "address": "",
+  "phone": "",
+  "email": "admissions@depeakacademy.com.ng",
+  "website": "www.depeakacademy.com.ng",
+  "academicYear": "2025/2026",
+  "term": "First Term",
+  "admissionFee": "",
+  "currency": "NGN",
+  "allowRegistrations": true,
+  "enableEmail": false,
+  "enableSms": false,
+  "idPrefix": "STU",
+  "idPadding": 4,
+  "notes": "",
+  "updatedAt": ""
+}

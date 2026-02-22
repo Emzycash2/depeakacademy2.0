@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Peak Academy — School Profile</title>
+  <meta name="description" content="Peak Academy is a KG–SS school in Mushin, Lagos, nurturing confident, creative and disciplined learners." />
+  <meta property="og:title" content="Peak Academy — School Profile" />
+  <meta property="og:description" content="KG–SS | Basic 1–12 | Mushin, Lagos." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0a6cf1" />
+
+  <!-- Fonts (optional) -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="Peak Academy Home">
+        <!-- Replace src with your logo file -->
+        <img src="img/logo.png" alt="Peak Academy logo" />
+        <span class="name">Peak Academy</span>
+      </a>
+      <button class="menu-btn" aria-label="Toggle menu" id="menuBtn">☰</button>
+      <nav aria-label="Primary">
+        <ul id="menu">
+          <li><a href="#about">About</a></li>
+          <li><a href="#vision">Vision & Mission</a></li>
+          <li><a href="#academics">Academics</a></li>
+          <li><a href="#facilities">Facilities</a></li>
+          <li><a href="#admissions">Admissions</a></li>
+          <li><a href='#results'>Portal</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+    <!-- Hero -->
+  <main id="home" class="container">
+    <section class="hero" aria-label="Hero">
+      <div>
+        <span class="badge">KG & Nursery � Basic 1-12 � Mushin, Lagos</span>
+        <h1>We nurture confident, curious, and disciplined learners.</h1>
+        <p>At Peak Academy, we combine strong academics with character building, technology, and creativity - preparing students to lead anywhere.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#admissions">Start Admission</a>
+          <a class="btn btn-outline" href="#about">Learn More</a>
+        </div>
+      </div>
+
+      <aside class="hero-slider" id="heroSlider" aria-label="School highlights carousel">
+        <div class="slide-track">
+          <article class="slide is-active" data-index="0">
+            <div class="slide-media slide-media-1"></div>
+            <div class="slide-content">
+              <h3>Excellent Learning Environment</h3>
+              <p>Safe classrooms, caring teachers, and strong support for every learner.</p>
+            </div>
+          </article>
+          <article class="slide" data-index="1">
+            <div class="slide-media slide-media-2"></div>
+            <div class="slide-content">
+              <h3>Technology and Innovation</h3>
+              <p>ICT-enabled lessons and practical sessions that build modern skills.</p>
+            </div>
+          </article>
+          <article class="slide" data-index="2">
+            <div class="slide-media slide-media-3"></div>
+            <div class="slide-content">
+              <h3>Clubs, Sports and Leadership</h3>
+              <p>Debate, coding, music, sports and competitions that build confidence.</p>
+            </div>
+          </article>
+        </div>
+
+        <button class="slider-nav prev" type="button" id="prevSlide" aria-label="Previous slide">�</button>
+        <button class="slider-nav next" type="button" id="nextSlide" aria-label="Next slide">�</button>
+
+        <div class="slider-dots" aria-label="Carousel indicators">
+          <button class="dot active" type="button" data-slide="0" aria-label="Slide 1"></button>
+          <button class="dot" type="button" data-slide="1" aria-label="Slide 2"></button>
+          <button class="dot" type="button" data-slide="2" aria-label="Slide 3"></button>
+        </div>
+      </aside>
+    </section>
+    <!-- About -->
+    <section id="about" aria-labelledby="about-h">
+      <div class="section-head">
+        <h2 id="about-h">About Peak Academy</h2>
+        <p class="kicker">Founded to inspire excellence and integrity.</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>Who We Are</h3>
+          <p>Peak Academy is a forward‑thinking learning community in Mushin, Lagos. We offer a complete pathway from Kindergarten through Senior Secondary, balancing rigorous academics with values, leadership and creativity.</p>
+        </article>
+        <article class="card">
+          <h3>What Makes Us Different</h3>
+          <ul class="list">
+            <li>Qualified, caring teachers</li>
+            <li>Structured discipline with love</li>
+            <li>Technology‑enabled classrooms</li>
+            <li>Clubs & competitions that build confidence</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Vision & Mission & Values -->
+    <section id="vision" aria-labelledby="vm-h">
+      <div class="section-head">
+        <h2 id="vm-h">Vision, Mission & Values</h2>
+        <p class="kicker">Clear direction. Strong culture.</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>Our Vision</h3>
+          <p>To raise globally minded learners who excel in character, knowledge and innovation.</p>
+        </article>
+        <article class="card">
+          <h3>Our Mission</h3>
+          <p>Deliver quality education through skilled teachers, modern facilities and a safe, supportive environment that nurtures every child’s potential.</p>
+        </article>
+        <article class="card">
+          <h3>Core Values</h3>
+          <span class="pill">Excellence</span>
+          <span class="pill">Integrity</span>
+          <span class="pill">Discipline</span>
+          <span class="pill">Innovation</span>
+          <span class="pill">Teamwork</span>
+          <span class="pill">Service</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- Academics -->
+    <section id="academics" aria-labelledby="acad-h">
+      <div class="section-head">
+        <h2 id="acad-h">Academic Structure</h2>
+        <p class="kicker">KG • Nursery • Basic 1–6 • JSS 1–3 • SS 1–3</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <h3>Early Years (KG & Nursery)</h3>
+          <p>Play‑based, literacy & numeracy foundations, social skills and creativity.</p>
+        </article>
+        <article class="card">
+          <h3>Basic (Primary 1–6)</h3>
+          <p>English, Mathematics, Basic Science, Social Studies, Civic, ICT, Arts and more.</p>
+        </article>
+        <article class="card">
+          <h3>Secondary (JSS & SS)</h3>
+          <p>Broad junior curriculum; senior pathways in Science, Arts and Commercial.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Facilities -->
+    <section id="facilities" aria-labelledby="fac-h">
+      <div class="section-head">
+        <h2 id="fac-h">Facilities & Student Life</h2>
+        <p class="kicker">Safe spaces, smart tools, strong culture.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card"><h3>ICT & Library</h3><p>Computer lab with internet access, stocked library for research & reading culture.</p></article>
+        <article class="card"><h3>Science Labs</h3><p>Hands‑on practicals in Basic Science, Biology, Chemistry and Physics.</p></article>
+        <article class="card"><h3>Clubs & Sports</h3><p>Press club, debate, music, coding, football, chess, spelling bee and more.</p></article>
+      </div>
+
+      <div class="achievements" style="margin-top:16px">
+        <div class="ach"><strong>100%</strong> <span>Value‑driven culture</span></div>
+        <div class="ach"><strong>Top</strong> <span>Competition finalists</span></div>
+        <div class="ach"><strong>Parent</strong> <span>Partnership focus</span></div>
+        <div class="ach"><strong>Safe</strong> <span>Child‑friendly campus</span></div>
+      </div>
+    </section>
+
+    <!-- Admissions -->
+    <section id="admissions" aria-labelledby="adm-h">
+      <div class="section-head">
+        <h2 id="adm-h">Admissions</h2>
+        <p class="kicker">Simple, transparent and supportive.</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <h3>Buy/Request Form</h3>
+          <p>Pick up an admission form at the school office or request via email.</p>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <h3>Assessment</h3>
+          <p>Entrance test and brief interview (class‑appropriate).</p>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <h3>Enrollment</h3>
+          <p>Submit documents, pay fees, receive welcome pack and term calendar.</p>
+        </div>
+      </div>
+      <p class="help">Required documents typically include birth certificate, last report sheet, and 2 passport photos.</p>
+      <button class="btn btn-primary" id="registerNowBtn" style="margin-top:20px;">Register Now</button>
+    </section>
+
+    <!-- Registration Offline Popup -->
+    <div id="registrationPopup" class="popup-overlay" style="display:none;">
+      <div class="popup-content">
+        <span class="popup-close" onclick="closeRegistrationPopup()">&times;</span>
+        <h3>Registration Temporarily Offline</h3>
+        <p>Our online registration system is currently offline. Please visit us at:</p>
+        <p><strong>6 Alafia Street, opposite Cameroon Junction, Mushin, Lagos State</strong></p>
+        <p>Our friendly staff will assist you with the registration process.</p>
+        <p><strong>Phone:</strong> <a href="tel:+2347067333944">07067333944</a> / <a href="tel:+2347032180555">07032180555</a></p>
+        <button class="btn btn-primary" onclick="closeRegistrationPopup()">Close</button>
+      </div>
+    </div>
+
+    <!-- Results Portal -->
+<section id="results">
+  <div class="section-head">
+    <h2>Check Results & Student Portal</h2>
+    <p class="kicker">View results or access your student account.</p>
+  </div>
+  
+  <div class="results-grid">
+    <!-- Check Results Card -->
+    <div class="card results-card">
+      <h3>Check Results</h3>
+      <p>Students can securely view & print their termly results.</p>
+      <a class='btn btn-primary' href='/results portal/index.html' style="margin-top:15px;">View Results</a>
+    </div>
+
+    <!-- Student Login Card -->
+    <div class="card login-card">
+      <h3>Student Portal</h3>
+      <p>Sign in to your student account.</p>
+      <button class="btn btn-primary" id="loginToggleBtn" style="margin-top:15px;">Sign In</button>
+      
+      <form id="studentLoginForm" class="student-login-form" style="display:none; margin-top:20px;">
+        <label>
+          <span class="small">Full Name</span>
+          <input type="text" id="studentName" name="name" required placeholder="Enter your full name" />
+        </label>
+        <label>
+          <span class="small">Password</span>
+          <input type="password" id="studentPassword" name="password" required placeholder="Enter your password" />
+        </label>
+        <button class="btn btn-primary" type="submit" style="width:100%; margin-top:10px;">Access Portal</button>
+      </form>
+    </div>
+  </div>
+</section>
+    <!-- Results Portal
+  <section id="results">
+      <div class="section-head">
+        <h2>Check Results</h2>
+        <p class="kicker">Students can securely view & print their termly results.</p>
+      </div>
+      <form class="card result-form" id="resultForm">
+        <label>Admission Number
+          <input type="text" id="admissionNo" name="admission" required placeholder="e.g. PAK1234"/>
+        </label>
+        <label>Session
+          <select id="session" name="session" required>
+            <option value="">Select Session</option>
+            <option>2023/2024</option>
+            <option>2024/2025</option>
+          </select>
+        </label>
+        <label>Term
+          <select id="term">
+            <option value="">Select Term</option>
+            <option value="1st Term">1st Term</option>
+            <option value="2nd Term">2nd Term</option>
+            <option value="3rd Term">3rd Term</option>
+          </select>
+
+        </label>
+        <button class="btn btn-primary" type="submit">Check Result</button>
+      </form>
+
+      <div class="result-card" id="resultCard">
+        <div id="resultContent"></div>
+        <div class="result-actions">
+          <button class="print-btn" onclick="printResult()">🖨️ Print</button>
+        </div>
+      </div>
+    </section> -->
+
+    <!-- Contact -->
+    <section id="contact" aria-labelledby="contact-h">
+      <div class="section-head">
+        <h2 id="contact-h">Contact & Location</h2>
+        <p class="kicker">We’d love to hear from you.</p>
+      </div>
+
+      <div class="contact-wrap">
+        <div class="card">
+          <h3>Reach Us</h3>
+          <p><strong>Address:</strong> 6 Alafia Street, opposite Cameroon Junction, Mushin, Lagos State</p>
+          <p><strong>Phone:</strong> <a href="tel:+2347067333944">07067333944</a> / <a href="tel:+2347032180555">07032180555</a></p>
+          <p><strong>Email:</strong> <a href="mailto:peakacademyedu@gmail.com">peakacademyedu@gmail.com</a></p>
+          <div style="display:flex; gap:10px; margin-top:10px;">
+            <a class="btn btn-primary" href="https://wa.me/2347067333944" target="_blank" rel="noopener">WhatsApp</a>
+            <a class="btn btn-outline" href="mailto:peakacademyedu@gmail.com">Send Email</a>
+          </div>
+        </div>
+
+        <form class="card" id="contactForm" aria-label="Contact form">
+          <h3>Quick Message</h3>
+          <div style="display:grid; gap:10px">
+            <label>
+              <span class="small">Your Name</span>
+              <input type="text" name="name" required placeholder="Full name" />
+            </label>
+            <label>
+              <span class="small">Email</span>
+              <input type="email" name="email" required placeholder="you@example.com" />
+            </label>
+            <label>
+              <span class="small">Message</span>
+              <textarea name="message" required placeholder="How can we help?"></textarea>
+            </label>
+            <button class="btn btn-primary" type="submit">Send Message</button>
+            <span class="help" id="formHelp">We’ll reply via email shortly.</span>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  
+
+  <!-- Footer -->
+  <footer>
+    <div class="container foot">
+      <div style="display:flex; align-items:center; gap:10px">
+        <img src="img/logo.png" alt="Peak Academy logo small" width="28" height="28" />
+        <strong>Peak Academy</strong>
+      </div>
+      <div class="small">© <span id="year"></span> Peak Academy, Mushin, Lagos. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

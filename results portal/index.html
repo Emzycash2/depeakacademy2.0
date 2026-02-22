@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Peak Academy — Result Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <img class="logo" src="/img/logo.png" alt="Peak Academy logo" />
+  <br>
+  <h1 style="text-align:center">Peak Academy Result Portal</h1>
+
+  <form class="result-form" id="resultForm">
+    <label>Admission Number
+      <input type="text" id="admissionNo" required placeholder="e.g. PAK1234"/>
+    </label>
+    <label>Session
+      <select id="session" required>
+        <option value="">Select Session</option>
+        <option>2023/2024</option>
+        <option>2024/2025</option>
+      </select>
+    </label>
+    <label>Term
+      <select id="term" required>
+        <option value="">Select Term</option>
+        <option value="1st Term">1st Term</option>
+        <option value="2nd Term">2nd Term</option>
+        <option value="3rd Term">3rd Term</option>
+      </select>
+    </label>
+    <button type="submit">Check Result</button>
+  </form>
+
+  <div class="result-card" id="resultCard" style="display:none">
+    <img class="logo" src="/img/logo.png" alt="Peak Academy logo" />
+    <div id="resultContent"></div>
+    <button class="print-btn" type="button" onclick="printResult()">🖨️ Print Result</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+[
+  {
+    "admissionNo": "PAK1234",
+    "name": "John Doe",
+    "class": "JSS 2",
+    "term": "2nd Term",
+    "session": "2024/2025",
+    "subjects": [
+      { "name": "English", "score": 78 },
+      { "name": "Mathematics", "score": 65 },
+      { "name": "Science", "score": 74 }
+    ],
+    "average": 72,
+    "remark": "Good performance"
+  },
+  {
+    "admissionNo": "PAK1235",
+    "name": "Mary James",
+    "class": "JSS 1",
+    "term": "2nd Term",
+    "session": "2024/2025",
+    "subjects": [
+      { "name": "English", "score": 82 },
+      { "name": "Mathematics", "score": 79 },
+      { "name": "Science", "score": 85 }
+    ],
+    "average": 82,
+    "remark": "Excellent performance"
+  },
+  {
+    "admissionNo": "PAK1734",
+    "name": "ADALU KEREKE",
+    "class": "JSS 2",
+    "term": "2nd Term",
+    "session": "2024/2025",
+    "subjects": [
+      { "name": "English", "score": 78 },
+      { "name": "Mathematics", "score": 65 },
+      { "name": "Science", "score": 74 }
+    ],
+    "average": 72,
+    "remark": "Good performance"
+  },
+  {
+    "admissionNo": "PAK1295",
+    "name": "Samuel James",
+    "class": "JSS 3",
+    "term": "2nd Term",
+    "session": "2024/2025",
+    "subjects": [
+      { "name": "English", "score": 82 },
+      { "name": "Mathematics", "score": 79 },
+      { "name": "Science", "score": 85 }
+    ],
+    "average": 82,
+    "remark": "Excellent performance"
+  },
+  {
+    "admissionNo": "PAK1395",
+    "name": "Elizabeth James",
+    "class": "JSS 3",
+    "term": "2nd Term",
+    "session": "2024/2025",
+    "subjects": [
+      { "name": "English", "score": 70 },
+      { "name": "Mathematics", "score": 80 },
+      { "name": "Science", "score": 86 },
+      { "name": "CCA", "score": 86 },
+      { "name": "Social", "score": 86 }
+    ],
+    "average": 82,
+    "remark": "Very good"
+  }
+]

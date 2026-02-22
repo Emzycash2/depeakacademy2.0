@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Peak Academy — Result Portal</title>
+  <style>
+    body { font-family: Arial, sans-serif; background:#f7f9fc; margin:0; padding:20px; }
+    h1, h2, h3 { color:#0a2a63; }
+    .result-form { background:#fff; padding:20px; border-radius:10px; max-width:400px; margin:0 auto; box-shadow:0 5px 20px rgba(0,0,0,0.08); }
+    label { display:block; margin-bottom:10px; font-weight:bold; }
+    input, select { width:100%; padding:10px; margin-top:5px; border:1px solid #ccc; border-radius:6px; }
+    button { background:#0a6cf1; color:#fff; padding:10px 16px; border:none; border-radius:6px; cursor:pointer; font-weight:bold; }
+    button:hover { background:#084db5; }
+    .result-card { background:#fff; padding:20px; margin-top:20px; border-radius:10px; box-shadow:0 5px 20px rgba(0,0,0,0.1); }
+    table { width:100%; border-collapse:collapse; margin-top:10px; }
+    th, td { border:1px solid #ccc; padding:8px; text-align:left; }
+    .print-btn { margin-top:15px; background:green; }
+  </style>
+</head>
+<body>
+
+  <h1 style="text-align:center">Peak Academy Result Portal</h1>
+
+  <form class="result-form" id="resultForm">
+    <label>Admission Number
+      <input type="text" id="admissionNo" required placeholder="e.g. PAK1234"/>
+    </label>
+    <label>Session
+      <select id="session" required>
+        <option value="">Select Session</option>
+        <option>2023/2024</option>
+        <option>2024/2025</option>
+      </select>
+    </label>
+    <label>Term
+      <select id="term" required>
+        <option value="">Select Term</option>
+        <option value="1st Term">1st Term</option>
+        <option value="2nd Term">2nd Term</option>
+        <option value="3rd Term">3rd Term</option>
+      </select>
+    </label>
+    <button type="submit">Check Result</button>
+  </form>
+
+  <div class="result-card" id="resultCard" style="display:none">
+    <div id="resultContent"></div>
+    <button class="print-btn" onclick="window.print()">🖨️ Print Result</button>
+  </div>
+
+<script>
+document.getElementById("resultForm").addEventListener("submit", async function(e){
+  e.preventDefault();
+
+  const admissionNo = document.getElementById("admissionNo").value;
+  const session = document.getElementById("session").value;
+  const term = document.getElementById("term").value;
+
+  try {
+    const res = await fetch("results.json");
+    const results = await res.json();
+
+    const student = results.find(r =>
+      r.admissionNo === admissionNo &&
+      r.session === session &&
+      r.term === term
+    );
+
+    if(student){
+      let subjectsHTML = "";
+      student.subjects.forEach(sub => {
+        subjectsHTML += `<tr><td>${sub.name}</td><td>${sub.score}</td></tr>`;
+      });
+
+      document.getElementById("resultContent").innerHTML = `
+        <div style="text-align:center">
+          <h2>PEAK ACADEMY</h2>
+          <h3>Term Result Slip</h3>
+        </div>
+        <h3>${student.name} (${student.admissionNo})</h3>
+        <p>Class: ${student.class} | Term: ${student.term} | Session: ${student.session}</p>
+        <table>
+          <tr><th>Subject</th><th>Score</th></tr>
+          ${subjectsHTML}
+        </table>
+        <p><strong>Average:</strong> ${student.average}</p>
+        <p><strong>Remark:</strong> ${student.remark}</p>
+      `;
+      document.getElementById("resultCard").style.display = "block";
+    } else {
+      document.getElementById("resultContent").innerHTML = "<p style='color:red'>❌ No result found. Check Admission No/Term/Session</p>";
+      document.getElementById("resultCard").style.display = "block";
+    }
+
+  } catch (err) {
+    alert("⚠️ Error loading results file.");
+    console.error(err);
+  }
+});
+</script>
+
+</body>
+</html>

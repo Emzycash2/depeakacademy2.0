@@ -1,0 +1,90 @@
+[
+  {
+    "admissionNo": "PAK1234",
+    "name": "John Emeka Doe",
+    "class": "JSS 2",
+    "term": "2nd Term",
+    "session": "2024/2025",
+    "position": "5th",
+    "subjects": [
+      {
+        "name": "English",
+        "score": 78
+      },
+      {
+        "name": "Mathematics",
+        "score": 65
+      },
+      {
+        "name": "Science",
+        "score": 74
+      }
+    ],
+    "average": 72,
+    "remark": "Good performance"
+  },
+  {
+    "admissionNo": "PAK2345",
+    "name": "Mariam Chidera James",
+    "class": "JSS 1",
+    "term": "2nd Term",
+    "session": "2024/2025",
+    "position": "2nd",
+    "subjects": [
+      {
+        "name": "English",
+        "score": 82
+      },
+      {
+        "name": "Mathematics",
+        "score": 79
+      },
+      {
+        "name": "Science",
+        "score": 86
+      },
+      {
+        "name": "Computer",
+        "score": 99
+      },
+      {
+        "name": "Vocational",
+        "score": 89
+      }
+    ],
+    "average": "",
+    "remark": ""
+  },
+  {
+    "admissionNo": "PAK3456",
+    "name": "Adalu Kereke Okoro",
+    "class": "JSS 2",
+    "term": "2nd Term",
+    "session": "2024/2025",
+    "position": "7th",
+    "subjects": [
+      {
+        "name": "English",
+        "score": 70
+      },
+      {
+        "name": "Mathematics",
+        "score": 80
+      },
+      {
+        "name": "Science",
+        "score": 86
+      },
+      {
+        "name": "CCA",
+        "score": 86
+      },
+      {
+        "name": "Social",
+        "score": 86
+      }
+    ],
+    "average": 82,
+    "remark": "Very good"
+  }
+]

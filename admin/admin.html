@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Portal | Student Registration - Depeak Academy</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+    <div class="admin-container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="logo-area">
+                <a href="https://www.depeakacademy.com.ng" class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                    <div class="logo-text">Admin<span>Portal</span></div>
+                </a>
+            </div>
+            
+            <div class="nav-menu">
+                <a href="admin.html" class="nav-item active">
+                    <i class="fas fa-user-plus"></i>
+                    <span>Register Student</span>
+                </a>
+                <a href="students.html" class="nav-item">
+                    <i class="fas fa-users"></i>
+                    <span>View Students</span>
+                </a>
+                <a href="dashboard.html" class="nav-item">
+                    <i class="fas fa-chart-bar"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="settings.html" class="nav-item">
+                    <i class="fas fa-cog"></i>
+                    <span>Settings</span>
+                </a>
+            </div>
+            
+            <div class="user-area">
+                <div class="user-avatar">AD</div>
+                <div class="user-info">
+                    <h4>Admin User</h4>
+                    <p>Administrator</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Page Header -->
+            <div class="page-header">
+                <div class="page-title">
+                    <h1>Student Registration Portal</h1>
+                    <p>Register new students to Depeak Academy</p>
+                </div>
+                <div class="header-actions">
+                    <button class="btn btn-secondary" id="clearForm">
+                        <i class="fas fa-eraser"></i> Clear Form
+                    </button>
+                    <button class="btn btn-success" id="viewStudents">
+                        <i class="fas fa-list"></i> View Students
+                    </button>
+                </div>
+            </div>
+
+            <div class="notice warning" id="registrationsNotice" style="display: none;">
+                Registrations are currently disabled in settings.
+            </div>
+
+            <!-- Registration Form -->
+            <div class="form-container">
+                <div class="form-title">
+                    <i class="fas fa-user-graduate"></i>
+                    <h2>Student Registration Form</h2>
+                </div>
+
+                <form id="studentRegistrationForm">
+                    <!-- Personal Information Section -->
+                    <div class="form-section">
+                        <div class="section-header">
+                            <i class="fas fa-user-circle"></i>
+                            <h3>Personal Information</h3>
+                        </div>
+                        
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="firstName" class="required">First Name</label>
+                                <input type="text" id="firstName" class="form-control" placeholder="Enter first name" required>
+                                <div class="error-message" id="firstNameError"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="middleName" class="required">Middle Name</label>
+                                <input type="text" id="middleName" class="form-control" placeholder="Enter middle name" required>
+                                <div class="error-message" id="middleNameError"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="lastName" class="required">Last Name (Surname)</label>
+                                <input type="text" id="lastName" class="form-control" placeholder="Enter last name (surname)" required>
+                                <div class="error-message" id="lastNameError"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="contactAddress" class="required">Contact Address</label>
+                                <textarea id="contactAddress" class="form-control" placeholder="Enter full contact address" rows="2" required></textarea>
+                                <div class="error-message" id="contactAddressError"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="dateOfBirth" class="required">Date of Birth</label>
+                                <input type="date" id="dateOfBirth" class="form-control" required>
+                                <div class="error-message" id="dateOfBirthError"></div>
+                            </div>
+                            
+                            <div class="inline-group">
+                                <div class="form-group">
+                                    <label for="stateOfOrigin" class="required">State of Origin</label>
+                                    <input type="text" id="stateOfOrigin" class="form-control" placeholder="Enter state" required>
+                                    <div class="error-message" id="stateOfOriginError"></div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="sex" class="required">Sex</label>
+                                    <select id="sex" class="form-control" required>
+                                        <option value="">Select Gender</option>
+                                        <option value="Male">Male</option>
+                                        <option value="Female">Female</option>
+                                    </select>
+                                    <div class="error-message" id="sexError"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Information Section -->
+                    <div class="form-section">
+                        <div class="section-header">
+                            <i class="fas fa-address-book"></i>
+                            <h3>Contact Information</h3>
+                        </div>
+                        
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="telNo" class="required">Telephone Number</label>
+                                <input type="tel" id="telNo" class="form-control" placeholder="Enter phone number" required>
+                                <div class="error-message" id="telNoError"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="religion" class="required">Religion</label>
+                                <select id="religion" class="form-control" required>
+                                    <option value="">Select Religion</option>
+                                    <option value="Christianity">Christianity</option>
+                                    <option value="Islam">Islam</option>
+                                    <option value="Traditional">Traditional</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                                <div class="error-message" id="religionError"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="previousSchool" class="required">Previous School Attended</label>
+                                <input type="text" id="previousSchool" class="form-control" placeholder="Enter school name" required>
+                                <div class="error-message" id="previousSchoolError"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="emailAddress" class="required">Email Address</label>
+                                <input type="email" id="emailAddress" class="form-control" placeholder="Enter email address" required>
+                                <div class="error-message" id="emailAddressError"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Next of Kin Section -->
+                    <div class="form-section">
+                        <div class="section-header">
+                            <i class="fas fa-user-friends"></i>
+                            <h3>Next of Kin Information</h3>
+                        </div>
+                        
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="nextOfKin" class="required">Next of Kin Full Name</label>
+                                <input type="text" id="nextOfKin" class="form-control" placeholder="Enter full name" required>
+                                <div class="error-message" id="nextOfKinError"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="nextOfKinPhone" class="required">Next of Kin Phone</label>
+                                <input type="tel" id="nextOfKinPhone" class="form-control" placeholder="Enter phone number" required>
+                                <div class="error-message" id="nextOfKinPhoneError"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Academic & Health Information -->
+                    <div class="form-section">
+                        <div class="section-header">
+                            <i class="fas fa-school"></i>
+                            <h3>Academic & Health Information</h3>
+                        </div>
+                        
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="class" class="required">Class</label>
+                                <select id="class" class="form-control" required>
+                                    <option value="">Select Class</option>
+                                    <option value="JSS 1">JSS 1</option>
+                                    <option value="JSS 2">JSS 2</option>
+                                    <option value="JSS 3">JSS 3</option>
+                                    <option value="SSS 1">SSS 1</option>
+                                    <option value="SSS 2">SSS 2</option>
+                                    <option value="SSS 3">SSS 3</option>
+                                    <option value="Primary 1">Primary 1</option>
+                                    <option value="Primary 2">Primary 2</option>
+                                    <option value="Primary 3">Primary 3</option>
+                                    <option value="Primary 4">Primary 4</option>
+                                    <option value="Primary 5">Primary 5</option>
+                                    <option value="Primary 6">Primary 6</option>
+                                </select>
+                                <div class="error-message" id="classError"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="healthCondition">Student Health Condition</label>
+                                <textarea id="healthCondition" class="form-control" placeholder="Enter any health conditions or 'None' if healthy" rows="2"></textarea>
+                                <div class="error-message" id="healthConditionError"></div>
+                            </div>
+                            
+                            <div class="form-group full-width">
+                                <label for="parentSignature" class="required">Parent/Guardian Signature & Date</label>
+                                <div class="inline-group">
+                                    <input type="text" id="parentSignature" class="form-control" placeholder="Enter parent/guardian name" required>
+                                    <input type="date" id="signatureDate" class="form-control" required>
+                                </div>
+                                <div class="error-message" id="parentSignatureError"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Form Actions -->
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-secondary" id="previewBtn">
+                            <i class="fas fa-eye"></i> Preview
+                        </button>
+                        <button type="submit" class="btn btn-primary" id="submitBtn">
+                            <i class="fas fa-save"></i> Register Student
+                        </button>
+                    </div>
+
+                    <!-- Loading Indicator -->
+                    <div class="loading" id="loadingIndicator">
+                        <div class="spinner"></div>
+                        <p>Registering student, please wait...</p>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Recent Registrations -->
+            <div class="recent-section">
+                <div class="recent-header">
+                    <h3>Recent Registrations</h3>
+                    <button class="btn btn-secondary" id="refreshBtn">
+                        <i class="fas fa-sync-alt"></i> Refresh
+                    </button>
+                </div>
+                
+                <table class="recent-table">
+                    <thead>
+                        <tr>
+                            <th>Student ID</th>
+                            <th>Full Name</th>
+                            <th>Class</th>
+                            <th>Date Registered</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="recentStudents">
+                        <!-- Data will be loaded here -->
+                        <tr>
+                            <td colspan="5" style="text-align: center; padding: 2rem; color: var(--gray);">
+                                <i class="fas fa-user-graduate" style="font-size: 2rem; margin-bottom: 1rem; display: block;"></i>
+                                <p>No recent registrations to display</p>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div class="modal" id="successModal">
+        <div class="modal-content">
+            <div class="modal-icon">
+                <i class="fas fa-check"></i>
+            </div>
+            <h3>Student Registered Successfully!</h3>
+            <p>The student has been successfully registered in the system.</p>
+            
+            <div class="student-id" id="generatedStudentId">
+                PAK1234
+            </div>
+            
+            <p>You can now print the admission letter or register another student.</p>
+            
+            <div style="display: flex; gap: 1rem; margin-top: 1.5rem;">
+                <button class="btn btn-secondary" id="printBtn">
+                    <i class="fas fa-print"></i> Print Admission
+                </button>
+                <button class="btn btn-primary" id="closeModal">
+                    <i class="fas fa-user-plus"></i> Register Another
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Preview Modal -->
+    <div class="modal" id="previewModal">
+        <div class="modal-content" style="max-width: 700px; text-align: left;">
+            <div class="section-header" style="margin-bottom: 1.5rem;">
+                <i class="fas fa-eye"></i>
+                <h3>Registration Preview</h3>
+            </div>
+            
+            <div id="previewContent">
+                <!-- Preview will be generated here -->
+            </div>
+            
+            <div style="display: flex; gap: 1rem; margin-top: 2rem; justify-content: flex-end;">
+                <button class="btn btn-secondary" id="closePreview">
+                    Close
+                </button>
+                <button class="btn btn-primary" id="submitFromPreview">
+                    <i class="fas fa-save"></i> Confirm & Register
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>
+
